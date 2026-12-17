@@ -1,0 +1,49 @@
+# Okabe-Ito accessible matplotlib style
+# From DUNE "Accessibility in talks" (DocDB-31519).
+#
+# The key line is axes.prop_cycle below: it cycles COLOR together with
+# LINESTYLE and MARKER, so every series differs by shape as well as hue. That
+# is what makes plots readable for colorblind viewers AND in black and white.
+#
+# Use:  import matplotlib.pyplot as plt; plt.style.use("okabe-ito.mplstyle")
+#
+# Note: Okabe-Ito yellow (F0E442) has low contrast on a white canvas, so it sits
+# 5th in the cycle and only appears with 5+ series; the marker/linestyle still
+# distinguish it. For bar/area charts, color alone is not enough either way —
+# add hatching or direct labels (see SKILL.md).
+
+axes.prop_cycle: (cycler('color', ['000000', 'E69F00', '56B4E9', '009E73', 'F0E442', '0072B2', 'D55E00', 'CC79A7']) + cycler('linestyle', ['-', '--', '-.', ':', '-', '--', '-.', ':']) + cycler('marker', ['o', 's', '^', 'D', 'v', 'P', 'X', '*']))
+
+# Sans-serif fonts (dyslexia-friendly, matches slide themes)
+font.family: sans-serif
+font.sans-serif: Lato, Arial, Helvetica, DejaVu Sans
+font.size: 13
+
+# High-contrast off-black text on a clean canvas
+text.color: 424242
+axes.labelcolor: 424242
+axes.edgecolor: 737373
+xtick.color: 424242
+ytick.color: 424242
+axes.titlesize: 15
+axes.labelsize: 13
+
+# Clean white canvas (sits on the off-white slide background)
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+axes.grid: True
+grid.color: dddddd
+grid.linewidth: 0.8
+axes.axisbelow: True
+
+# Readable lines and markers
+lines.linewidth: 2.2
+lines.markersize: 6
+legend.frameon: False
+legend.fontsize: 12
+
+# Crisp export
+figure.dpi: 120
+savefig.dpi: 200
+savefig.bbox: tight

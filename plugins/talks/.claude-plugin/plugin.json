@@ -1,0 +1,10 @@
+{
+  "name": "talks",
+  "version": "0.1.0",
+  "description": "Talks and plots everyone in the room can read: colorblind-safe Okabe-Ito plots, alt text, high-contrast and dyslexia-friendly Markdown slide decks, following DUNE's Accessibility in talks guidance (DocDB-31519).",
+  "author": {
+    "name": "Gavin S. Davies"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["dune", "slides", "accessibility", "colorblind", "matplotlib", "root"]
+}

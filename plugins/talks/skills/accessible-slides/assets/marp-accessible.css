@@ -1,0 +1,179 @@
+/*
+ * @theme accessible
+ * Accessible Marp theme for colorblindness, low vision, and dyslexia.
+ * Based on DUNE "Accessibility in talks" (DocDB-31519).
+ * Marp theme: set `theme: accessible` in frontmatter.
+ *
+ * Design choices and why:
+ *  - Off-white background + off-black text: high contrast without pure-white
+ *    glare (helps dyslexia / visual stress).
+ *  - Sans-serif font stack: easier letter decoding for dyslexia.
+ *  - Bold (not underline, not color-only) for emphasis: survives colorblindness.
+ *  - Accent colors from the Okabe-Ito palette: distinguishable under the common
+ *    colorblindness types.
+ */
+
+@import 'default';
+@import url("https://fonts.googleapis.com/css?family=Lato:400,700,900");
+
+:root {
+  /* Contrast: off-black on off-white (DocDB-31519) */
+  --ink: #424242;
+  --ink-soft: #737373;
+  --paper: #fafafa;
+
+  /* Okabe-Ito accent palette */
+  --oi-orange: #E69F00;
+  --oi-skyblue: #56B4E9;
+  --oi-green: #009E73;
+  --oi-yellow: #F0E442;
+  --oi-blue: #0072B2;
+  --oi-vermillion: #D55E00;
+  --oi-purple: #CC79A7;
+
+  /* Dyslexia-friendly pastel backgrounds (use via `_class: pastel`) */
+  --paper-peach: #fdf1e7;
+  --paper-mint: #eaf6ef;
+}
+
+section {
+  font-family: "Lato", "Aptos", Arial, "Helvetica Neue", "DejaVu Sans", sans-serif;
+  font-size: 30px;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  padding: 64px 72px;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+section.lead {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+}
+
+/* Dyslexia-friendly pastel variants: `<!-- _class: pastel -->` (peach)
+   or `<!-- _class: mint -->` (light green) to cut glare further. */
+section.pastel { background: var(--paper-peach); }
+section.mint { background: var(--paper-mint); }
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 0.45em 0;
+  color: var(--oi-blue);
+  line-height: 1.15;
+}
+
+h1 { font-size: 1.75em; }
+h2 { font-size: 1.35em; }
+h3 {
+  font-size: 1.1em;
+  color: var(--oi-vermillion);
+}
+
+p,
+ul,
+ol,
+blockquote,
+table,
+pre {
+  margin-top: 0.7em;
+}
+
+/* Emphasis via weight, never underline or color alone. */
+strong,
+b {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+a {
+  color: var(--oi-blue);
+  text-decoration: underline; /* links only — underline signals "link", not emphasis */
+}
+
+code {
+  font-family: "DejaVu Sans Mono", "Consolas", monospace;
+  background: #ececec;
+  color: #1a1a1a;
+  padding: 0.08em 0.28em;
+  border-radius: 0.18em;
+}
+
+pre {
+  border: 1px solid #d0d0d0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+pre code {
+  display: block;
+  padding: 0.75em 0.9em;
+  background: #f0f0f0;
+}
+
+blockquote {
+  margin-left: 0;
+  padding-left: 1em;
+  border-left: 4px solid var(--oi-skyblue);
+  color: var(--ink-soft);
+}
+
+ul li::marker,
+ol li::marker {
+  color: var(--oi-blue);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78em;
+}
+
+th,
+td {
+  padding: 0.38em 0.52em;
+  border: 1px solid #cfcfcf;
+}
+
+thead th {
+  background: #ededed;
+  color: var(--ink);
+}
+
+tbody tr:nth-child(even) td {
+  background: rgba(0, 0, 0, 0.035);
+}
+
+header,
+footer,
+section::after {
+  color: var(--ink-soft);
+  font-size: 0.52em;
+}
+
+section::after {
+  font-weight: 700;
+}
+
+img,
+svg {
+  max-width: 100%;
+  max-height: 520px;
+}
+
+/* Okabe-Ito accent utility classes for inline highlights that still need a
+   second cue (pair with bold) — e.g. <span class="oi-vermillion">**peak**</span>. */
+.oi-orange { color: var(--oi-orange); }
+.oi-skyblue { color: var(--oi-skyblue); }
+.oi-green { color: var(--oi-green); }
+.oi-blue { color: var(--oi-blue); }
+.oi-vermillion { color: var(--oi-vermillion); }
+.oi-purple { color: var(--oi-purple); }
