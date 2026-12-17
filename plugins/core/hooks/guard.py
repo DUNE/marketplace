@@ -57,7 +57,6 @@ SUBCOMMANDS = {
 }
 WRAPPERS = {"sudo", "env", "command", "nice", "nohup", "time", "exec", "xargs"}
 GIT_OPTS_WITH_VALUE = {"-C", "-c", "--git-dir", "--work-tree", "--namespace"}
-SPLIT_RE = re.compile(r"&&|\|\||[;|&\n]|\$\(|`|\(|\)")
 
 
 def decide(decision: str, reason: str) -> None:
@@ -69,11 +68,30 @@ def decide(decision: str, reason: str) -> None:
     sys.exit(0)
 
 
-def words(segment: str) -> list[str]:
+
+def segments(command: str) -> list:
+    """Split a command into simple commands at shell operators, keeping quoted text whole.
+
+    shlex in punctuation mode returns |, ||, &&, ; and & as their own tokens and leaves
+    quoted strings intact, so a grep pattern such as "a\\|art" is not read as a pipe into
+    `art`. The contents of $( ) and backticks are scanned as well.
+    """
+    lex = shlex.shlex(command.replace("$(", " ; ").replace("`", " ; "), posix=True,
+                      punctuation_chars=";&|()")
+    lex.whitespace_split = True
+    lex.commenters = "#"
+    out, cur = [], []
     try:
-        return shlex.split(segment, comments=True)
-    except ValueError:
-        return segment.split()
+        for tok in lex:
+            if tok and set(tok) <= set(";&|()\n"):
+                out.append(cur)
+                cur = []
+            else:
+                cur.append(tok)
+    except ValueError:  # unbalanced quotes: fall back to plain splitting
+        return [command.split()]
+    out.append(cur)
+    return [c for c in out if c]
 
 
 def strip_prefix(argv: list[str]) -> list[str]:
@@ -106,8 +124,8 @@ def git_subcommand(args: list[str]) -> str | None:
 
 
 def check_bash(command: str) -> None:
-    for segment in SPLIT_RE.split(command):
-        argv = strip_prefix(words(segment))
+    for argv in segments(command.replace("\n", " ; ")):
+        argv = strip_prefix(argv)
         if not argv:
             continue
         for w in argv:
