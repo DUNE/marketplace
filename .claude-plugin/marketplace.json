@@ -35,6 +35,22 @@
       "description": "Accessible talks and plots: Okabe-Ito colors, alt text, dyslexia-friendly decks (DUNE DocDB-31519).",
       "version": "0.1.0",
       "category": "dune"
+    },
+    {
+      "name": "art-to-phlex",
+      "source": {
+        "source": "github",
+        "repo": "DUNE/art-to-phlex-agents"
+      },
+      "description": "Preview. Phase-1 art-to-Phlex migration of one art module: separate and extract the algorithm, verify, review, test and validate, with a written binding plan. Until the kit ships a plugin manifest, set KIT to the installed path or use its install.sh.",
+      "category": "dune",
+      "strict": false,
+      "license": "Apache-2.0",
+      "keywords": [
+        "phlex",
+        "art",
+        "migration"
+      ]
     }
   ]
 }
