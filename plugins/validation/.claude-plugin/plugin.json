@@ -1,0 +1,10 @@
+{
+  "name": "validation",
+  "version": "0.1.0",
+  "description": "Check that a change to art/LArSoft code does what it should: row-by-row comparison of job output between two builds, the producer/consumer graph of a job chain, a module's framework contract, and a read-only C++ reviewer subagent.",
+  "author": {
+    "name": "Gavin S. Davies"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["dune", "larsoft", "art", "regression", "validation", "code-review"]
+}
