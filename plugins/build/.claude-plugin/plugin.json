@@ -1,0 +1,10 @@
+{
+  "name": "build",
+  "version": "0.1.0",
+  "description": "Build DUNE and LArSoft packages: developing against a released environment with Spack and MPD on AL9, with the setup rules and a symptom table for the usual failures.",
+  "author": {
+    "name": "Gavin S. Davies"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["dune", "larsoft", "spack", "mpd", "al9", "build"]
+}

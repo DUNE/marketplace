@@ -21,6 +21,13 @@
       "description": "Row-by-row comparison of art job output between builds, job-chain product graphs, module contracts, and a C++ reviewer.",
       "version": "0.1.0",
       "category": "dune"
+    },
+    {
+      "name": "build",
+      "source": "./plugins/build",
+      "description": "Develop DUNE and LArSoft packages against a released environment with Spack and MPD on AL9.",
+      "version": "0.1.0",
+      "category": "dune"
     }
   ]
 }
