@@ -7,5 +7,13 @@
     "description": "Agent skills, subagents and hooks for DUNE software work. Draft for discussion; not yet adopted by DUNE.",
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "DUNE basics: AI disclosure on commits and PRs, orientation in the software stack, and guardrail hooks.",
+      "version": "0.1.0",
+      "category": "dune"
+    }
+  ]
 }
