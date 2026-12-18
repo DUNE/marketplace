@@ -1,10 +1,17 @@
 {
   "name": "writing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Writing for people: a plain-language style (ISO 24495-1) for docs, reports, PR descriptions and announcements, and a stricter ASD-STE100 style for procedures and readers whose first language is not English.",
   "author": {
     "name": "Gavin S. Davies"
   },
   "license": "Apache-2.0",
-  "keywords": ["dune", "writing", "plain-language", "iso-24495", "ste", "documentation"]
+  "keywords": [
+    "dune",
+    "writing",
+    "plain-language",
+    "iso-24495",
+    "ste",
+    "documentation"
+  ]
 }

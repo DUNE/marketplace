@@ -13,7 +13,7 @@ announcements and procedures.
 | `explain-ste` | skill | ASD-STE100 (Simplified Technical English) style, only when asked: procedures, runbooks and text for readers whose first language is not English or for translation. |
 
 Neither skill is applied to code, equations, command output or commit messages.
-`plain-language` adapts parts of the MIT-licensed iso-24495-skill; see its `NOTICE.md`.
+`plain-language` adapts parts of the MIT-licensed iso-24495-skill; see its `references/NOTICE.md`.
 
 The art-to-Phlex kit carries copies of both skills; this plugin is the source. Fix them here
 first.

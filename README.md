@@ -108,6 +108,39 @@ own copies of three general skills. This marketplace is their source:
 Change them here, then run the kit's `maintainers/sync-shared-skills.sh` to copy them across.
 Its `--check` mode fails if a copy has drifted.
 
-## License
+## Contributing
 
-Apache-2.0. See [LICENSE](LICENSE).
+Open an issue or a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) describes the plugin
+layout, naming and the checks a pull request must pass. If AI helped, end each commit with a
+`Generated-with:` or `Assisted-by:` trailer and the pull request with the matching footer,
+as `dune-pr-disclosure` in `core` describes.
+
+Every push and pull request runs `.github/workflows/check.yml`: the skills against the
+[Agent Skills specification](https://agentskills.io/specification), the two manifests of
+each plugin against each other and the catalog, a search for personal paths, spelling, and
+`claude plugin validate`. Run the same checks locally with
+`pre-commit run --all-files` and `claude plugin validate .`.
+
+## Credits
+
+The layout, the Cursor manifests, the way skills are offered to other agents through
+`.agents/skills/`, and the CI checks follow
+[usatlas/marketplace](https://github.com/usatlas/marketplace), the USATLAS marketplace for
+ATLAS analysis. Our `.pre-commit-config.yaml` is adapted from theirs; see `NOTICE.md`.
+
+## Copyright and Licensing
+
+Copyright © 2026 FERMI NATIONAL ACCELERATOR LABORATORY for the benefit of the DUNE
+Collaboration.
+
+This repository, and all software contained within, except where noted in `NOTICE.md`, is
+licensed under the Apache License, Version 2.0 (the "License"); you may not use this file
+except in compliance with the License. You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Copyright is granted to FERMI NATIONAL ACCELERATOR LABORATORY on behalf of the Deep
+Underground Neutrino Experiment (DUNE). Unless required by applicable law or agreed to in
+writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
+WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
