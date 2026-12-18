@@ -40,7 +40,7 @@ In Claude Code:
 
 From a local clone, use the path instead: `/plugin marketplace add ~/github/marketplace`.
 
-Each skill is a plain `SKILL.md` file, the format that Codex, opencode and Gemini CLI also
+Each skill is a plain `SKILL.md` file, the format that Codex, opencode and Antigravity also
 read. To use a skill with another tool, link or copy its directory into that tool's skills
 folder. The hooks and subagents are Claude Code features.
 
