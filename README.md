@@ -15,6 +15,7 @@ lists plugins, each plugin in its own directory.
 | `validation` | Before-and-after comparison of art job output, the producer/consumer graph of a job chain, and a C++ reviewer subagent |
 | `build` | Developing a DUNE or LArSoft package with Spack and MPD |
 | `talks` | Accessible slides and plots (Okabe-Ito, alt text, dyslexia-friendly layout) |
+| `writing` | Plain-language style (ISO 24495-1) for docs, reports and PR descriptions; ASD-STE100 for procedures on request |
 | `art-to-phlex` | The phase-1 art-to-Phlex migration kit, installed from its own repository |
 
 Plugin names are short (`core`, not `dune-core`) so they do not look like the Phlex-era

@@ -37,6 +37,13 @@
       "category": "dune"
     },
     {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Writing for people: plain language (ISO 24495-1) by default, ASD-STE100 for procedures on request.",
+      "version": "0.1.0",
+      "category": "dune"
+    },
+    {
       "name": "art-to-phlex",
       "source": {
         "source": "github",
