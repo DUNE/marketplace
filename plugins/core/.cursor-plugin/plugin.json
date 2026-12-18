@@ -1,0 +1,19 @@
+{
+  "name": "core",
+  "displayName": "Core",
+  "description": "DUNE basics for any agent session: AI disclosure on commits and PRs, orientation in the DUNE software stack, and guardrail hooks (no push, no credential reads, ask before grid data movement).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gavin S. Davies"
+  },
+  "repository": "https://github.com/DUNE/marketplace",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dune",
+    "larsoft",
+    "cvmfs",
+    "ai-disclosure",
+    "guardrails"
+  ],
+  "skills": "./skills/"
+}

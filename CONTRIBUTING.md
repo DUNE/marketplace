@@ -4,7 +4,8 @@
 
 ```text
 plugins/<name>/
-├── .claude-plugin/plugin.json   # name, version, description
+├── .claude-plugin/plugin.json   # name, version, description (Claude Code)
+├── .cursor-plugin/plugin.json   # the same, plus "skills" and "agents" paths (Cursor)
 ├── README.md                    # what it does, who owns it, what it needs
 ├── skills/<skill>/SKILL.md      # one directory per skill; scripts/ and references/ beside it
 ├── agents/<agent>.md            # subagents (optional)
@@ -32,6 +33,7 @@ repository is listed with a `github` source instead of a directory here (see `ar
    that one field.
 4. Scripts copied from another repository say where they came from and at which commit, so
    fixes go to the source first.
-5. You bumped the plugin's `version`.
+5. You bumped the plugin's `version` in both `.claude-plugin/plugin.json` and
+   `.cursor-plugin/plugin.json`, and they still agree.
 6. If you changed a skill the art-to-Phlex kit also carries (see the README), sync the kit's
    copy in the same week.

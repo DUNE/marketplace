@@ -1,10 +1,12 @@
 # DUNE agent marketplace
 
-Skills, subagents and hooks that help AI coding agents work on DUNE software. It follows
-the layout of [usatlas/marketplace](https://github.com/usatlas/marketplace): a catalog that
-lists plugins, each plugin in its own directory.
+Skills, subagents and hooks that help AI coding agents work on DUNE software. The skills
+use the open [Agent Skills](https://agentskills.io) format, so any agent that reads it can use
+them: Claude Code, Codex, Cursor, Antigravity, Gemini CLI and others. The layout follows
+[usatlas/marketplace](https://github.com/usatlas/marketplace): a catalog that lists plugins,
+each plugin in its own directory.
 
-Add the marketplace once, then install the plugins you want:
+In Claude Code, add the marketplace once, then install the plugins you want:
 
 ```text
 /plugin marketplace add DUNE/marketplace
@@ -57,6 +59,25 @@ folder. The hooks and subagents are Claude Code features.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to add or change a plugin.
 
+## Other agents
+
+| Agent | How to install | What you get |
+|---|---|---|
+| Claude Code | `/plugin marketplace add DUNE/marketplace`, then `/plugin install <plugin>@dune` | skills, subagents, hooks |
+| Cursor | the plugin's `.cursor-plugin/plugin.json` | skills, subagents |
+| Codex, Antigravity, Gemini CLI, others reading `.agents/skills/` | clone this repository and run `./install.sh` | skills |
+
+`install.sh` links each skill into `~/.agents/skills/`, or into a project's
+`.agents/skills/` with `--project DIR`. Name plugins to link only those
+(`./install.sh core writing`); `--list` shows what each plugin holds, and `--remove` takes
+the links away. The links point into your clone, so `git pull` updates them. Restart the
+agent afterwards so it finds the skills.
+
+Hooks and subagents are Claude Code features. With other agents the guardrails in `core`
+do not run: rely on your agent's own permission settings, and see `plugins/core/README.md`
+for what the hook blocks. The Cursor manifests follow usatlas/marketplace and have not been
+tested here yet.
+
 ## Plugins from other repositories
 
 `art-to-phlex` lives in [DUNE/art-to-phlex-agents](https://github.com/DUNE/art-to-phlex-agents)
@@ -64,6 +85,11 @@ and keeps its own reviewers and releases; the catalog only points at it. The kit
 plugin manifest, finds its files through `${CLAUDE_PLUGIN_ROOT}`, and applies its deny and ask
 rules from a hook in migration sessions only. Its README (Method C) gives the session flags:
 start in the module's worktree with `--add-dir /cvmfs --add-dir ../phlex-notes`.
+
+Installing `art-to-phlex` also installs `writing`, which it declares as a dependency. It
+does not pull in `core`, because `core`'s hook denies `git push` in every session, and the
+kit has its own guard that acts only in migration sessions. Outside Claude Code, use the
+kit's own `install.sh`.
 
 Its four comparison and graph scripts are also copied into `validation`. The two
 repositories should agree which one owns them.
