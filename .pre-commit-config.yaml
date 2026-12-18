@@ -1,0 +1,61 @@
+# Checks run in CI (.github/workflows/check.yml) and locally with `pre-commit run --all-files`.
+# Adapted from usatlas/marketplace (MIT; see NOTICE.md). Hook versions are pinned by commit.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c # frozen: v6.0.0
+    hooks:
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: check-json
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+      - id: trailing-whitespace
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: 57b21406f092110c18776e39b0bda50d37c945c8 # frozen: v2.4.3
+    hooks:
+      - id: codespell
+        files: ^.*\.(py|md|sh|json)$
+        # vermillion: Okabe and Ito's own spelling of the colour; nd: near detector
+        args: ["-L", "vermillion,nd"]
+
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: 451b56af716f9f0d0c2b816503a3fd0cf8b036fa # frozen: v1.29.0
+    hooks:
+      - id: zizmor
+        files: "^\\.github"
+        args: [--persona=pedantic]
+
+  # Agent Skills specification (agentskills.io). The validator looks one level deep, so it
+  # runs once per plugin's skills/ directory. Link reachability is skipped: it depends on
+  # other sites being up, not on the skills.
+  - repo: https://github.com/agent-ecosystem/skill-validator
+    rev: 0e0290d354eda9c6b9cb3b4d82a1716a8ecd03bf # frozen: v1.6.1
+    hooks:
+      - id: skill-validator
+        name: skill-validator (build)
+        args: ["check", "--skip", "links", "plugins/build/skills"]
+      - id: skill-validator
+        name: skill-validator (core)
+        args: ["check", "--skip", "links", "plugins/core/skills"]
+      - id: skill-validator
+        name: skill-validator (talks)
+        args: ["check", "--skip", "links", "plugins/talks/skills"]
+      - id: skill-validator
+        name: skill-validator (validation)
+        args: ["check", "--skip", "links", "plugins/validation/skills"]
+      - id: skill-validator
+        name: skill-validator (writing)
+        args: ["check", "--skip", "links", "plugins/writing/skills"]
+
+  - repo: local
+    hooks:
+      - id: check-manifests
+        name: plugin manifests agree, no personal paths
+        entry: python3 scripts/check_manifests.py
+        language: system
+        pass_filenames: false
+        always_run: true

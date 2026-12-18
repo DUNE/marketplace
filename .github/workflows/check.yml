@@ -1,0 +1,29 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  check:
+    name: Skills, manifests and catalog
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # checkout the repository
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Pre-commit checks (Agent Skills spec, manifests, spelling, whitespace)
+        run: pipx run pre-commit run --all-files --show-diff-on-failure
+
+      - name: Claude Code plugin and catalog validation
+        run: npx --yes @anthropic-ai/claude-code plugin validate .
