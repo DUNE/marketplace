@@ -22,6 +22,9 @@ fixes there first.
 | `art_physics.py compare` | histograms with ratio panels, KS and chi2, and the row-by-row check; writes PNGs, a PDF and `summary.md` | PyROOT |
 | `art_compare.py diff` | quick leaf-by-leaf diff of **flat** trees (TFileService ntuples, or flatten output) | `uproot awkward numpy` in a virtual environment outside the repository |
 
+Both scripts are in this skill's `scripts/` directory: `scripts/art_compare.py` and
+`scripts/art_physics.py`. Run them with `python3`.
+
 `art_compare.py diff` cannot read real art event files: uproot does not decode
 `recob::Hit` or `art::Assns`. Use `art_physics.py` for art products.
 

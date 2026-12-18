@@ -19,7 +19,7 @@
       "name": "validation",
       "source": "./plugins/validation",
       "description": "Row-by-row comparison of art job output between builds, job-chain product graphs, module contracts, and a C++ reviewer.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "dune"
     },
     {
@@ -40,7 +40,7 @@
       "name": "writing",
       "source": "./plugins/writing",
       "description": "Writing for people: plain language (ISO 24495-1) by default, ASD-STE100 for procedures on request.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "dune"
     },
     {

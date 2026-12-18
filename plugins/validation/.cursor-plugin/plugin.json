@@ -2,7 +2,7 @@
   "name": "validation",
   "displayName": "Validation",
   "description": "Check that a change to art/LArSoft code does what it should: row-by-row comparison of job output between two builds, the producer/consumer graph of a job chain, a module's framework contract, and a read-only C++ reviewer subagent.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Gavin S. Davies"
   },

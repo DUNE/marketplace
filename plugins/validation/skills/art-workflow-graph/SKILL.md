@@ -19,6 +19,9 @@ The scripts are in `scripts/` next to this file, copied unchanged from
 fixes there first. Both are regex-based and need only Python 3. They point you at the right
 lines; they do not replace reading the code.
 
+Both scripts are in this skill's `scripts/` directory: `scripts/art_graph.py` and
+`scripts/art_inventory.py`. Run them with `python3`; they need only the standard library.
+
 ## The chain: `art_graph.py`
 
 1. For each stage, have the human (or you, if allowed) write the resolved configuration and
