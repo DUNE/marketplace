@@ -1,0 +1,21 @@
+# Code owners review every change before it reaches main. A ruleset on main
+# requires one approval from the owner of the files a pull request touches.
+# Whoever adds a plugin is added here as its owner, in the same pull request.
+# The last matching pattern wins.
+
+*                   @gavinsdavies
+
+# CI, Dependabot and repository settings
+/.github/           @gavinsdavies
+
+# Catalog, manifests and checks
+/.claude-plugin/    @gavinsdavies
+/scripts/           @gavinsdavies
+/install.sh         @gavinsdavies
+
+# Plugins
+/plugins/build/      @gavinsdavies
+/plugins/core/       @gavinsdavies
+/plugins/talks/      @gavinsdavies
+/plugins/validation/ @gavinsdavies
+/plugins/writing/    @gavinsdavies

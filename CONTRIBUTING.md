@@ -37,3 +37,10 @@ repository is listed with a `github` source instead of a directory here (see `ar
    `.cursor-plugin/plugin.json`, and they still agree.
 6. If you changed a skill the art-to-Phlex kit also carries (see the README), sync the kit's
    copy in the same week.
+7. A new plugin adds a line for `/plugins/<name>/` to `.github/CODEOWNERS`, naming you as
+   its owner.
+
+## Review
+
+Changes reach `main` only through a pull request. CI must pass, and the code owner of the
+files you touched (`.github/CODEOWNERS`) must approve.
