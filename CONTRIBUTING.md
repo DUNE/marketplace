@@ -33,3 +33,5 @@ repository is listed with a `github` source instead of a directory here (see `ar
 4. Scripts copied from another repository say where they came from and at which commit, so
    fixes go to the source first.
 5. You bumped the plugin's `version`.
+6. If you changed a skill the art-to-Phlex kit also carries (see the README), sync the kit's
+   copy in the same week.

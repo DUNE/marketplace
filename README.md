@@ -64,6 +64,20 @@ start in the module's worktree with `--add-dir /cvmfs --add-dir ../phlex-notes`.
 Its four comparison and graph scripts are also copied into `validation`. The two
 repositories should agree which one owns them.
 
+### Skills shared with the kit
+
+The kit has to work without this marketplace (in Codex, or from a clone), so it carries its
+own copies of three general skills. This marketplace is their source:
+
+| Skill | Source here | Copy in the kit |
+|---|---|---|
+| `dune-pr-disclosure` | `plugins/core/skills/` | `skills/dune-pr-disclosure/` |
+| `plain-language` | `plugins/writing/skills/` | `skills/plain-language/` |
+| `explain-ste` | `plugins/writing/skills/` | `skills/explain-ste/` |
+
+Change them here, then run the kit's `maintainers/sync-shared-skills.sh` to copy them across.
+Its `--check` mode fails if a copy has drifted.
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
