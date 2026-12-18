@@ -8,7 +8,7 @@ The DUNE basics. Install this one first:
 
 | Component | Type | What it does |
 |---|---|---|
-| `dune-pr-disclosure` | skill | `Generated-by:` / `Assisted-by:` commit trailers and the matching 🤖 PR footer, from the draft DUNE AI usage policy |
+| `dune-pr-disclosure` | skill | `Generated-with:` / `Assisted-by:` commit trailers and the matching 🤖 PR footer, from the draft DUNE AI usage policy |
 | `dune-software-context` | skill | Which repository holds what, where released source sits on CVMFS, how to read the release's versions, and the Phlex-era repository map |
 | guardrails | PreToolUse hook | Denies `git push`, credential reads and grid deletions; asks before grid copies, job submission and remote shells |
 
