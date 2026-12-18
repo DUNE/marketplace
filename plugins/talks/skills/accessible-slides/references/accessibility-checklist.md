@@ -43,15 +43,21 @@ References: Okabe-Ito explainer (siegal.bio.nyu.edu/color-palette/);
 ## 2. Low vision / blindness
 
 **Why.** Audience members may use a **screen reader** to follow along. Screen
-readers need text they can parse — alt text for images, and ideally an HTML
-version of the deck — and they can't read a flat PDF of a slide image well.
+readers need text they can parse — alt text for images, slide titles, and a
+version of the deck that keeps them — and they can't read a flat PDF of a slide
+image well.
 
-- **Upload in advance, in two formats:** **PDF** (opens universally) **and HTML**
-  (screen-reader friendly). Share the HTML link on Indico next to the PDF. A
-  pptx with speaker notes summarizing each slide is a bonus where applicable.
+- **Upload in advance, in two formats:** the **PDF** (opens universally) **and**
+  a version a screen reader can read: the `.pptx`, a tagged PDF, a Google
+  Slides link, or an HTML export (Marp, Remark.js). Speaker notes that
+  summarize each slide help too.
+- **A title on every slide.** Screen-reader users move through a deck by
+  slide titles.
 - **Alt text on every figure and logo.** Briefly say what the plot shows, what
   the axes are, units, and the takeaway — like a paper caption. See
   `alt-text-guide.md`.
+  A logo that repeats on every slide can be marked decorative instead, so a
+  screen reader doesn't announce it 30 times.
 - **For math**, sharing a text source (e.g. the LaTeX/Markdown) helps screen
   readers parse formulas.
 - **High contrast**, but avoid pure-black-on-pure-white glare. Use:
@@ -74,8 +80,8 @@ uncomfortable.
   a highlight or a different color is a weaker fallback (and color hurts
   colorblind viewers); italics only if necessary.
 - **Off-white / pastel background** to cut glare — e.g. light green or peach.
-  The accessible Marp theme uses `#fafafa` by default and offers a `pastel`
-  slide class.
+  In Marp, the accessible theme uses `#fafafa` by default and offers a `pastel`
+  slide class; in other tools, set the background in the theme.
 
 ## Audit checklist
 
@@ -86,7 +92,8 @@ Walk these when reviewing a deck. Report findings located to a specific slide.
 - [ ] No slide is a wall of text; bullets are short, one idea each.
 - [ ] Emphasis uses **bold**, not underline or color-only.
 - [ ] Every figure/plot has descriptive, caption-style alt text.
-- [ ] Every logo has alt text.
+- [ ] Every logo has alt text, or is marked decorative if it repeats on every slide.
 - [ ] Plot series are distinguishable in **grayscale** (line style / marker / hatch).
 - [ ] Plot colors come from Okabe-Ito; no red-vs-green-only encoding.
-- [ ] Plan to export and upload **both PDF and HTML**, with the HTML link shared.
+- [ ] Every slide has a title.
+- [ ] Plan to upload **the PDF plus a screen-reader version** (`.pptx`, tagged PDF, Slides link or HTML).

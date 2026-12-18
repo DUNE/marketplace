@@ -1,8 +1,8 @@
 {
   "name": "talks",
   "displayName": "Talks",
-  "description": "Talks and plots everyone in the room can read: colorblind-safe Okabe-Ito plots, alt text, high-contrast and dyslexia-friendly Markdown slide decks, following DUNE's Accessibility in talks guidance (DocDB-31519).",
-  "version": "0.1.0",
+  "description": "Talks and plots everyone in the room can read: colorblind-safe Okabe-Ito plots, alt text, high-contrast and dyslexia-friendly slide decks in any tool, following DUNE's Accessibility in talks guidance (DocDB-31519).",
+  "version": "0.2.0",
   "author": {
     "name": "Gavin S. Davies"
   },

@@ -32,13 +32,21 @@ dropping in Phase 4, with Module Porting the largest component throughout.](phle
 ```
 
 **Logos** get short functional alt text: `![DUNE collaboration logo](dune-logo.svg)`
-— enough to identify it; no need to describe the artwork.
+— enough to identify it; no need to describe the artwork. A logo that repeats on every
+slide (in a footer or the template) is better marked decorative, so a screen
+reader announces it once, on the title slide, and not on every slide.
 
 ## Syntax by tool
 
 - **Marp / Remark.js / Markdown:** the text in the square brackets *is* the alt
   text: `![your description here](image.png)`. It is read by screen readers and
   does not appear on the slide, so be as descriptive as needed.
+- **PowerPoint:** right-click the picture or chart → View Alt Text. Tick "Mark as
+  decorative" for images that carry no information.
+- **Google Slides:** right-click the image → Alt text.
+- **Keynote:** select the image → Format → Image → Description.
+- **Beamer / LaTeX:** `\includegraphics[alt={your description here}]{image}`, in
+  recent LaTeX kernels.
 - **Decorative images** that carry no information (a background flourish) can take
   empty alt — `![](bg.png)` — so screen readers skip them. Use this sparingly;
   almost every plot carries information.
