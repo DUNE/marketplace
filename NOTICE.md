@@ -10,7 +10,7 @@ except as follows.
   [iso-24495-skill](https://github.com/danyuchn/iso-24495-skill) v0.1.0, Copyright (c) 2026
   Dustin Yuchen Teng. The licence text and what was adapted are in
   `plugins/writing/skills/plain-language/references/NOTICE.md`.
-- `.pre-commit-config.yaml` is adapted from
+- `.pre-commit-config.yaml` and `.github/dependabot.yml` are adapted from
   [usatlas/marketplace](https://github.com/usatlas/marketplace), under this licence:
 
 ```text
