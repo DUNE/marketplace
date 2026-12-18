@@ -3,19 +3,19 @@
 # Whoever adds a plugin is added here as its owner, in the same pull request.
 # The last matching pattern wins.
 
-*                   @gavinsdavies
+*                   @DUNE/agent-skills-maintainers
 
 # CI, Dependabot and repository settings
-/.github/           @gavinsdavies
+/.github/           @DUNE/agent-skills-maintainers
 
 # Catalog, manifests and checks
-/.claude-plugin/    @gavinsdavies
-/scripts/           @gavinsdavies
-/install.sh         @gavinsdavies
+/.claude-plugin/    @DUNE/agent-skills-maintainers
+/scripts/           @DUNE/agent-skills-maintainers
+/install.sh         @DUNE/agent-skills-maintainers
 
 # Plugins
-/plugins/build/      @gavinsdavies
-/plugins/core/       @gavinsdavies
-/plugins/talks/      @gavinsdavies
-/plugins/validation/ @gavinsdavies
-/plugins/writing/    @gavinsdavies
+/plugins/build/      @DUNE/agent-skills-maintainers
+/plugins/core/       @DUNE/agent-skills-maintainers
+/plugins/talks/      @DUNE/agent-skills-maintainers
+/plugins/validation/ @DUNE/agent-skills-maintainers
+/plugins/writing/    @DUNE/agent-skills-maintainers
