@@ -126,7 +126,7 @@ each plugin against each other and the catalog, a search for personal paths, spe
 The layout, the Cursor manifests, the way skills are offered to other agents through
 `.agents/skills/`, and the CI checks follow
 [usatlas/marketplace](https://github.com/usatlas/marketplace), the USATLAS marketplace for
-ATLAS analysis. Our `.pre-commit-config.yaml` is adapted from theirs; see `NOTICE.md`.
+ATLAS analysis. `CREDITS.md` lists all outside material, its licence and what we changed.
 
 ## Copyright and Licensing
 

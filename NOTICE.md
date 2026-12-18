@@ -2,7 +2,7 @@
 
 Everything in this repository is Copyright © 2026 FERMI NATIONAL ACCELERATOR LABORATORY for
 the benefit of the DUNE Collaboration, under the Apache License, Version 2.0 (`LICENSE`),
-except as follows.
+except as follows. `CREDITS.md` lists every piece of outside material in one table.
 
 ## Adapted from MIT-licensed work
 
