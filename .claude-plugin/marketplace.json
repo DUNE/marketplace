@@ -4,7 +4,7 @@
     "name": "Gavin S. Davies"
   },
   "metadata": {
-    "description": "Agent skills, subagents and hooks for DUNE software work. Draft for discussion; not yet adopted by DUNE.",
+    "description": "Agent skills, subagents and hooks for DUNE software work.",
     "version": "0.1.0"
   },
   "plugins": [

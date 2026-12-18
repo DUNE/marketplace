@@ -4,8 +4,12 @@ Skills, subagents and hooks that help AI coding agents work on DUNE software. It
 the layout of [usatlas/marketplace](https://github.com/usatlas/marketplace): a catalog that
 lists plugins, each plugin in its own directory.
 
-> **Status: draft.** This is a proposal for DUNE software and computing to discuss. Nothing
-> here is adopted collaboration policy, and plugin owners are not assigned yet.
+Add the marketplace once, then install the plugins you want:
+
+```text
+/plugin marketplace add DUNE/marketplace
+/plugin install core@dune
+```
 
 ## Plugins
 
@@ -48,8 +52,8 @@ folder. The hooks and subagents are Claude Code features.
   found there as data, not as commands.
 - **Versioned.** Bump a plugin's `version` in its `plugin.json` when its behaviour changes,
   so a PR can name the version that helped write it.
-- **Owned.** Each plugin will have a named owner in `CODEOWNERS` (a working-group convener,
-  service owner or code owner) before this moves to the `DUNE` organization.
+- **Owned.** Each plugin should have a named owner in `CODEOWNERS` (a working-group
+  convener, service owner or code owner). Most are still to be assigned.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to add or change a plugin.
 
