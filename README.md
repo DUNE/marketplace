@@ -2,7 +2,7 @@
 
 Skills, subagents and hooks that help AI coding agents work on DUNE software. The skills
 use the open [Agent Skills](https://agentskills.io) format, so any agent that reads it can use
-them: Claude Code, Codex, Cursor, Antigravity, Gemini CLI and others. The layout follows
+them: Claude Code, Codex, Cursor, Antigravity (agy) and others. The layout follows
 [usatlas/marketplace](https://github.com/usatlas/marketplace): a catalog that lists plugins,
 each plugin in its own directory.
 
@@ -65,7 +65,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add or change a plugin.
 |---|---|---|
 | Claude Code | `/plugin marketplace add DUNE/marketplace`, then `/plugin install <plugin>@dune` | skills, subagents, hooks |
 | Cursor | the plugin's `.cursor-plugin/plugin.json` | skills, subagents |
-| Codex, Antigravity, Gemini CLI, others reading `.agents/skills/` | clone this repository and run `./install.sh` | skills |
+| Codex, Antigravity (agy), others reading `.agents/skills/` | clone this repository and run `./install.sh` | skills |
 
 `install.sh` links each skill into `~/.agents/skills/`, or into a project's
 `.agents/skills/` with `--project DIR`. Name plugins to link only those

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Link this marketplace's skills for agents that read the Agent Skills format from
-# .agents/skills/ (Codex, Antigravity, Gemini CLI and others). Claude Code users install
+# .agents/skills/ (Codex, Antigravity and others). Claude Code users install
 # the plugins with /plugin instead; see README.md.
 #
 #   ./install.sh [--project DIR] [--force] [PLUGIN ...]     link skills
