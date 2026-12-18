@@ -55,17 +55,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add or change a plugin.
 ## Plugins from other repositories
 
 `art-to-phlex` lives in [DUNE/art-to-phlex-agents](https://github.com/DUNE/art-to-phlex-agents)
-and keeps its own reviewers and releases; the catalog only points at it. It is a **preview**:
-the kit's agents read their files from `$KIT` and stop when it is unset, and the kit has no
-plugin manifest yet. Until both are fixed in the kit, either set `KIT` to the installed
-plugin's path, or install the kit with its `install.sh` as its README describes.
-
-What the kit needs before it installs cleanly as a plugin:
-
-1. a `.claude-plugin/plugin.json` with its name and version;
-2. `KIT` falling back to `${CLAUDE_PLUGIN_ROOT}` when it is unset;
-3. its permission rules (`.claude/settings.json`) moved to hooks, as `core` does, because a
-   plugin cannot set them; or a note to install `core` alongside it.
+and keeps its own reviewers and releases; the catalog only points at it. The kit ships its own
+plugin manifest, finds its files through `${CLAUDE_PLUGIN_ROOT}`, and applies its deny and ask
+rules from a hook in migration sessions only. Its README (Method C) gives the session flags:
+start in the module's worktree with `--add-dir /cvmfs --add-dir ../phlex-notes`.
 
 Its four comparison and graph scripts are also copied into `validation`. The two
 repositories should agree which one owns them.
