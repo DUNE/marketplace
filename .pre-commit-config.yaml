@@ -23,7 +23,7 @@ repos:
         args: ["-L", "vermillion,nd"]
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 451b56af716f9f0d0c2b816503a3fd0cf8b036fa # frozen: v1.29.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
     hooks:
       - id: zizmor
         files: "^\\.github"
@@ -33,7 +33,7 @@ repos:
   # runs once per plugin's skills/ directory. Link reachability is skipped: it depends on
   # other sites being up, not on the skills.
   - repo: https://github.com/agent-ecosystem/skill-validator
-    rev: 0e0290d354eda9c6b9cb3b4d82a1716a8ecd03bf # frozen: v1.6.1
+    rev: 899dba96e0d0d7d964308ac4df9657c68f581347 # frozen: v1.8.0
     hooks:
       - id: skill-validator
         name: skill-validator (build)
